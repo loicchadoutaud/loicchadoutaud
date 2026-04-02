@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Loïc
 
-<!--
-**loicchadoutaud/loicchadoutaud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on machine learning for computational biology.
 
-Here are some ideas to get you started:
+PhD in machine learning and computational biology and engineer, seeking full time research scientist roles. My
+ongoing research is at the interface of self-supervised learning, multi-modal learning and computational biology.
+I have focused on the analysis of pathological images and transcriptomic data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Spatial transcriptomics
+- Computational pathology
+- Deep learning
+- Mutlimodal Learning
