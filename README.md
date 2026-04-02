@@ -7,7 +7,8 @@ ongoing research is at the interface of self-supervised learning, multi-modal le
 I have focused on the analysis of pathological images and transcriptomic data.
 
 ## Interests
+- Self-Supervised Learning
+- Multi-modal Learning
 - Spatial transcriptomics
 - Computational pathology
-- Deep learning
-- Mutlimodal Learning
+
