@@ -8,7 +8,7 @@ I have focused on the analysis of pathological images and transcriptomic data.
 
 ## Interests
 - Self-Supervised Learning
-- Multi-modal Learning
+- Multimodal Learning
 - Spatial transcriptomics
 - Computational pathology
 
